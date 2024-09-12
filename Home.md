@@ -3,8 +3,8 @@
 ## Alunos
 
 * Caio Sampaio, RA 10391053.
-* Guilherme Picole, RA .
-* Vincenzo Alberice, RA .
-* Gustavo Schwarz, RA .
+* Guilherme Picole, RA 1038943.
+* Vincenzo Alberice, RA 10389354.
+* Gustavo Schwarz, RA 10389588.
 
 ## Projeto
